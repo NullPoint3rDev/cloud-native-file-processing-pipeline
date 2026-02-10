@@ -82,7 +82,6 @@ cloud-native-file-processing-pipeline/
 ├── docker-compose.yml        # Full stack: Postgres, RabbitMQ, MinIO, API, Worker, Prometheus
 ├── prometheus.yml            # Scrape config for local run (host)
 ├── prometheus-docker.yml     # Scrape config for Docker (upload-api:8080)
-└── VERIFICATION.md          # Step-by-step verification guide
 ```
 
 ---

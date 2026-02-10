@@ -10,8 +10,7 @@
 [![Prometheus](https://img.shields.io/badge/Prometheus-Metrics-E6522C?logo=prometheus&logoColor=white)](https://prometheus.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-**Event-driven file upload and processing** — upload files via REST, process asynchronously with RabbitMQ, store in S3-compatible MinIO, track jobs in PostgreSQL. Images get thumbnails, conversions, and optional text extraction (e.g. from photos via OCR); PDFs get page renders and text extraction. Built for learning and as a reference for cloud-native Java.
-
+**Event-driven file upload and processing** — upload files via REST, process asynchronously with RabbitMQ, store in S3-compatible MinIO, track jobs in PostgreSQL. Images get thumbnails, conversions, and optional text extraction (e.g. from photos via OCR); PDFs get page renders and text extraction. 
 ---
 
 ## ✨ Features

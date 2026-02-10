@@ -180,14 +180,6 @@ Upload API exposes **Micrometer** metrics at `/actuator/prometheus`.
 
 Health: `GET /actuator/health`.
 
----
-
-## 📄 Verification
-
-For a full step-by-step check (infrastructure, upload, worker, queues, MinIO, Prometheus), see **[VERIFICATION.md](VERIFICATION.md)**.
-
----
-
 ## 🔧 Troubleshooting
 
 | Issue | Fix |

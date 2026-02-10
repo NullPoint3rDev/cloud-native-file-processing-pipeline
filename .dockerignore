@@ -1,0 +1,24 @@
+# Build and IDE
+build/
+.gradle/
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Git and misc
+.git/
+.gitignore
+*.md
+!README.md
+.DS_Store
+*.log
+
+# Docker
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Keep gradle wrapper
+!gradle/wrapper/

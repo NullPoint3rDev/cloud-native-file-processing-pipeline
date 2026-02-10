@@ -1,0 +1,10 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  # When Prometheus runs in Docker, use host.docker.internal to reach apps on the host.
+  # When Prometheus runs on the host (not in Docker), use localhost:8080 instead.
+  - job_name: "upload-api"
+    metrics_path: "/actuator/prometheus"
+    static_configs:
+      - targets: ["host.docker.internal:8080"]

@@ -1,0 +1,27 @@
+app:
+  file-processing:
+    max-retries: 3
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/pipeline
+    username: pipeline
+    password: pipeline
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  rabbitmq:
+    listener:
+      simple:
+        prefetch: 2
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+minio:
+  endpoint: http://localhost:9000
+  access-key: minioadmin
+  secret-key: minioadmin
+  bucket: uploads
+  region: us-east-1

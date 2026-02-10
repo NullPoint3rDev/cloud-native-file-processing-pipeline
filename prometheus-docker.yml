@@ -1,0 +1,9 @@
+# Prometheus config when running inside Docker Compose (uses service names as targets)
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: "upload-api"
+    metrics_path: "/actuator/prometheus"
+    static_configs:
+      - targets: ["upload-api:8080"]
